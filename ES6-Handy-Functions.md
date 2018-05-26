@@ -1,3 +1,6 @@
+#### Markdown cheatsheet
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 ### Return a string with initial letter uppercase
 `ucfirst(string) {
    return string.charAt(0).toUpperCase() + string.slice(1);
@@ -37,7 +40,37 @@ let newArray = oldArray.map(val => ({name: val.text, userid: val.value}));
 
 ***
 ### Filter an array (remove specific values)
-personFlags = personFlags.filter(value => value !== undefined);
+
+```javascript
+let foods = [
+  {item: 'meat', category: 'protein'},
+  {item: 'wheat', category: 'grain'},
+  {item: 'eggs', category: 'protein'},
+  {item: 'yoghurt', category: 'dairy'},
+  {item: 'cheese', category: 'grain'},
+  {item: 'rice', category: 'protein'},
+  {item: 'milk', category: 'dairy'},
+];
+```
+**Remove protein**
+
+```javascript
+foods = foods.filter(value => value.category != 'protein');
+```
+**Result**
+```javascript
+console.log(foods); 
+
+/*
+[
+  {item: 'wheat', category: 'grain'},
+  {item: 'yoghurt', category: 'dairy'},
+  {item: 'cheese', category: 'grain'},
+  {item: 'milk', category: 'dairy'},
+]
+*/
+```
+
 ***
 
 ### Creating a custom promise

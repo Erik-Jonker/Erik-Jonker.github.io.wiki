@@ -52,12 +52,12 @@ let foods = [
   {item: 'milk', category: 'dairy'},
 ];
 ```
-**Remove protein**
+_Remove protein_
 
 ```javascript
 foods = foods.filter(value => value.category != 'protein');
 ```
-**Result**
+_Result_
 ```javascript
 console.log(foods); 
 
@@ -69,6 +69,14 @@ console.log(foods);
   {item: 'milk', category: 'dairy'},
 ]
 */
+```
+
+***
+
+### Random number
+_Random number between 0 - 99_
+```javascript
+let random = Math.floor((Math.random() * 99) + 0);
 ```
 
 ***

@@ -16,6 +16,28 @@ let random = Math.floor((Math.random() * 99) + 0);
 
 ***
 
+### Format South African cell number
+
+> 27836589874 to +27 83 658 9874
+
+```javascript
+formatMobile(mobile) {
+  if (!mobile) return null;
+
+  if(!(mobile.chartAt(0) === 2 && mobile.chartAt(1) === 7))
+  mobile = '27' + mobile;
+
+  mobile = '+' + mobile;
+  mobile = mobile.split('');
+  mobile.splice(3, 0, ' ');
+  mobile.splice(6, 0, ' ');
+  mobile.splice(10, 0, ' ');
+  return mobile.join('');
+},
+```
+
+***
+
 ### Find the index of an item in an array of objects by using the key
 `[{item: 'Bread', id: 4 }, { item: 'Milk', id: 9 }, { item: 'Coffee', id: 6}]`
 

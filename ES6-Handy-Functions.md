@@ -27,11 +27,11 @@ console.log(array[index].id) //9
 ### Duplicate an object array and change the keys
 _Change_
 
-`[{text: 'Koos', value: 1 }, { text: 'Joos', value: 4 }, { text: 'Boos', value: 3 }]`
+`[{text: 'Koos', value: 1}, {text: 'Joos', value: 4}, {text: 'Boos', value: 3}]`
 
 _to_
 
-`[{name: 'Koos', userid: 1 }, { name: 'Joos', userid: 4 }, { name: 'Boos', userid: 3 }]`
+`[{name: 'Koos', userid: 1}, {name: 'Joos', userid: 4}, {name: 'Boos', userid: 3}]`
 
 **Function:**
 ```javascript

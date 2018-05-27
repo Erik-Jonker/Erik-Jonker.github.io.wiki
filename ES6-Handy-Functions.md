@@ -38,6 +38,20 @@ formatMobile(mobile) {
 
 ***
 
+### Normal function vs Arrow function
+**Normal Function**
+```javascript
+function(cust){
+   return cust.name.toLowerCase().indexOf('Jon Snow') >= 0; //returns true or false
+}
+```
+**Arrow Function**
+```javascript
+cust => cust.name.toLowerCase().indexOf('Jon Snow') >=0 //return true or false
+```
+
+***
+
 ### Find the index of an item in an array of objects by using the key
 `[{item: 'Bread', id: 4 }, { item: 'Milk', id: 9 }, { item: 'Coffee', id: 6}]`
 
@@ -102,5 +116,33 @@ console.log(foods);
 ```
 
 ***
+
+### Using filters for search functions
+
+```javascript
+data(){
+   return {
+      searchFor: '',
+      customers: [
+          { id: '1', name: 'Jon Snow'},
+          { id: '2', name: 'Deanerys Targarian'},
+          { id: '3', name: 'Jaime Lanister'},
+          { id: '4', name: 'Tyron Lanister'}
+        ]
+    }
+},
+computed:
+{
+    filterCustomers()
+    {
+       return this.customers.filter(
+          cust => cust.name.toLowerCase().indexOf(this.searchFor.toLowerCase()) >=0
+       )
+    }
+}
+```
+
+***
+
 
 ### Creating a custom promise

@@ -82,7 +82,3 @@ let random = Math.floor((Math.random() * 99) + 0);
 ***
 
 ### Creating a custom promise
-
-### Calling an event in a child component
-
-### Emit an event to a parent

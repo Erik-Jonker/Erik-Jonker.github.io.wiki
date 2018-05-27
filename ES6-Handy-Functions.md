@@ -8,6 +8,13 @@ https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
 ***
 
+### Random number
+_Random number between 0 - 99_
+```javascript
+let random = Math.floor((Math.random() * 99) + 0);
+```
+
+***
 
 ### Find the index of an item in an array of objects by using the key
 `[{item: 'Bread', id: 4 }, { item: 'Milk', id: 9 }, { item: 'Coffee', id: 6}]`
@@ -40,6 +47,7 @@ let newArray = oldArray.map(val => ({name: val.text, userid: val.value}));
 
 ***
 ### Filter an array (remove specific values)
+> Handy for creating a search input
 
 ```javascript
 let foods = [
@@ -69,14 +77,6 @@ console.log(foods);
   {item: 'milk', category: 'dairy'},
 ]
 */
-```
-
-***
-
-### Random number
-_Random number between 0 - 99_
-```javascript
-let random = Math.floor((Math.random() * 99) + 0);
 ```
 
 ***

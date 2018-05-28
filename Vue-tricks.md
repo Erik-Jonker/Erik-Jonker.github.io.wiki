@@ -46,3 +46,18 @@ methods: {
 ***
 
 ### Creating a file uploader
+```html
+<v-text-field
+ @click="pickFile('ref')"
+ v-model='somemodel'
+ label="Select image"
+ prepend-icon='attach_file'>
+</v-text-field>
+ <input
+ type="file"
+ style="display: none"
+ :ref="'someref'"
+ accept="image/*"
+ @change="onFilePicked($event, 'someting')"
+>
+```

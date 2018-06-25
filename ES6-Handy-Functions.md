@@ -24,7 +24,7 @@ let random = Math.floor((Math.random() * 99) + 0);
 formatMobile(mobile) {
   if (!mobile) return null;
 
-  if(!(mobile.chartAt(0) === 2 && mobile.chartAt(1) === 7))
+  if(!(mobile.charAt(0) === 2 && mobile.charAt(1) === 7))
   mobile = '27' + mobile;
 
   mobile = '+' + mobile;
